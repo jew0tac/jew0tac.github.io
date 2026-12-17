@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>堂mv小草mv密桃_原创音乐MV制作团队_视觉影像工作室</title>
+<meta name="description" content="堂mv小草mv密桃是专注原创音乐MV的影像工作室，提供歌曲MV拍摄、视觉创意、后期调色与成片交付，让每一首歌都有画面。">
+<meta name="keywords" content="堂mv小草mv密桃,音乐MV,原创MV拍摄,MV制作团队,歌曲MV">
+<meta name="author" content="堂mv小草mv密桃">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="堂mv小草mv密桃_原创音乐MV制作团队">
+<meta property="og:description" content="从策划到成片，堂mv小草mv密桃为原创歌曲打造有情绪、有记忆点的音乐MV。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#161a26;
+  --ink-2:#3a4152;
+  --mute:#6b7280;
+  --line:#dfe3ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#4b3fd6;
+  --brand-2:#7a5cff;
+  --accent:#e0579b;
+  --gold:#f0b429;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(22,26,38,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(122,92,255,.25)}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,3rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.35rem,2.8vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--brand);font-weight:700;
+  background:rgba(75,63,214,.09);padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+
+/* ============ HEADER ============ */
+header.site{
+  position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);
+  background:rgba(246,247,251,.86);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:-.01em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(75,63,214,.3);
+}
+nav.menu ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center}
+nav.menu a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.menu a:hover{background:rgba(75,63,214,.1);color:var(--brand)}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:.55rem 1.1rem!important;border-radius:999px!important;
+  box-shadow:0 6px 18px rgba(75,63,214,.28);
+}
+.nav-cta:hover{background:var(--brand-2)!important;color:#fff!important}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;cursor:pointer;position:relative;
+}
+.burger span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .25s,opacity .25s;
+}
+.burger span:nth-child(1){top:15px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(3rem,7vw,6rem) 0;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(122,92,255,.20),transparent 70%),
+    radial-gradient(700px 380px at 5% 110%,rgba(224,87,155,.16),transparent 70%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 26px rgba(75,63,214,.3)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.75rem;margin-top:2.25rem;padding-top:1.5rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:clamp(1.35rem,2.4vw,1.8rem);color:var(--brand);letter-spacing:-.02em}
+.hero-stats div span{font-size:.83rem;color:var(--mute)}
+.hero-media{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}
+.hero-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero-media:hover img{transform:scale(1.05)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(22,26,38,.82);color:#fff;
+  padding:.6rem 1rem;border-radius:14px;font-size:.82rem;backdrop-filter:blur(6px);
+  display:flex;align-items:center;gap:.5rem;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(240,180,41,.28)}
+
+/* ============ SECTION ============ */
+section.block{padding:clamp(3rem,6vw,5rem) 0}
+.sec-head{max-width:60ch;margin-bottom:2.25rem}
+.sec-head p{color:var(--mute);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(122,92,255,.4)}
+.card-img{aspect-ratio:16/10;overflow:hidden;position:relative}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.07)}
+.tagline{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.74rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.5rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:auto;font-size:.82rem;color:var(--mute)}
+.mini-actions{display:flex;gap:.4rem}
+.mini-actions button{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;cursor:pointer;transition:all .18s;font-weight:600;
+}
+.mini-actions button:hover{border-color:var(--brand);color:var(--brand)}
+.mini-actions button.liked{background:rgba(224,87,155,.12);border-color:var(--accent);color:var(--accent)}
+.mini-actions button.saved{background:rgba(240,180,41,.16);border-color:var(--gold);color:#a97a05}
+
+/* ============ ABOUT ============ */
+.about{background:linear-gradient(180deg,var(--bg),#ffffff)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:5/4}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:rgba(75,63,214,.12);
+  color:var(--brand);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.22rem;
+}
+
+/* ============ FILTER ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.75rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .75rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;border:none;background:transparent;padding:.5rem .75rem;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.filter-bar input[type="search"]:focus{outline:none}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem .95rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(75,63,214,.25)}
+
+/* ============ PROCESS ============ */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem 1.25rem;
+  position:relative;transition:transform .22s,border-color .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-5px);border-color:rgba(122,92,255,.45);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);display:block;font-size:1.6rem;font-weight:800;
+  color:transparent;-webkit-text-stroke:1.6px var(--brand);letter-spacing:-.02em;margin-bottom:.5rem;
+}
+.step h3{font-size:1.05rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ============ FAQ ============ */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.15rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:rgba(122,92,255,.5);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;padding:.95rem 0;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:800;transition:transform .2s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{font-size:.93rem;color:var(--ink-2);padding-bottom:1rem;margin:0}
+
+/* ============ QUOTES ============ */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{
+  background:linear-gradient(160deg,#ffffff,#f3f0ff);border-radius:var(--radius);
+  border:1px solid var(--line);padding:1.5rem 1.4rem;position:relative;
+}
+.quote::before{content:"“";position:absolute;top:.4rem;right:1rem;font-size:3.4rem;color:rgba(122,92,255,.22);font-family:Georgia,serif;line-height:1}
+.quote p{font-size:.95rem;color:var(--ink-2);margin-bottom:1rem}
+.quote .who{display:flex;align-items:center;gap:.7rem;font-size:.86rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;color:#fff;font-weight:800;font-size:.85rem;flex:0 0 auto}
+.who strong{display:block;font-size:.9rem}
+.who span{color:var(--mute);font-size:.78rem}
+
+/* ============ CTA ============ */
+.cta-band{
+  background:linear-gradient(120deg,#2a2260,#4b3fd6 55%,#b6408a);
+  border-radius:28px;padding:clamp(2rem,5vw,3.5rem);color:#fff;text-align:center;
+  box-shadow:0 20px 50px rgba(75,63,214,.3);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;inset:auto -60px -120px auto;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);
+}
+.cta-band h2{color:#fff;position:relative}
+.cta-band p{color:rgba(255,255,255,.86);max-width:56ch;margin-inline:auto;position:relative}
+.cta-band .btn-primary{background:#fff;color:var(--brand);position:relative;margin-top:.6rem}
+.cta-band .btn-primary:hover{background:#f0eeff;color:var(--brand)}
+
+/* ============ FOOTER ============ */
+footer.site{
+  background:#12162a;color:#c7ccdf;padding:3rem 0 1.5rem;margin-top:clamp(3rem,6vw,5rem);
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.02em}
+footer.site a{color:#c7ccdf;font-size:.9rem;transition:color .18s}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8e97b5;
+}
+.foot-brand p{font-size:.9rem;color:#9aa3c0;max-width:40ch}
+
+/* ============ FLOAT ============ */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(75,63,214,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 12px 30px rgba(22,26,38,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  nav.menu ul{gap:0}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(22,26,38,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.menu.open{max-height:420px}
+  nav.menu ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem}
+  nav.menu a{display:block;padding:.75rem .6rem;border-radius:10px}
+  .nav-cta{text-align:center}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.5rem}
+  .hero-stats{gap:1.2rem}
+  .filter-bar{border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="堂mv小草mv密桃 首页">
+      <span class="logo-mark" aria-hidden="true">MV</span>
+      堂mv小草mv密桃
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <ul>
+        <li><a href="#work">作品集</a></li>
+        <li><a href="#about">团队介绍</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#voices">听他们说</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约档期</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创音乐影像工作室</span>
+        <h1>让一首歌，<em>长出一幅画面</em></h1>
+        <p class="hero-lead">
+          堂mv小草mv密桃专注原创歌曲的音乐视频制作。从听歌会、分镜、堪景、拍摄到调色成片，
+          我们用影像把旋律里的情绪具象化，让每一首作品都拥有可被反复观看的视觉记忆。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">查看近期作品</a>
+          <a class="btn btn-ghost" href="#process">了解制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>260+</strong><span>已交付MV成片</span></div>
+          <div><strong>38</strong><span>合作音乐人</span></div>
+          <div><strong>4.9</strong><span>客户平均满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=1000&q=70"
+             alt="堂mv小草mv密桃摄制组在录音棚旁架设摄影机拍摄音乐MV" loading="eager">
+        <figcaption class="hero-badge"><span class="dot" aria-hidden="true"></span>正在拍摄：城市夜色主题新单</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品筛选 -->
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作品精选</span>
+        <h2>近一年完成的音乐MV作品</h2>
+        <p>不同情绪、不同预算、不同拍摄条件，堂mv小草mv密桃都会在开拍前给出可直接执行的视觉方案。可按题材筛选，或直接搜索歌名与关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索作品名称 / 题材 / 场景，例如：海边、霓虹、雨夜" aria-label="搜索作品">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="city">城市</button>
+        <button class="chip" data-cat="nature">自然</button>
+        <button class="chip" data-cat="studio">棚拍</button>
+        <button class="chip" data-cat="story">剧情</button>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-cat="city" data-words="城市 夜色 霓虹 单曲 地铁 天桥">
+          <div class="card-img">
+            <span class="tagline">城市</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70"
+                 alt="城市夜景霓虹街道中歌手行走拍摄音乐MV画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《夜行线》— 都会流行单曲</h3>
+            <p>以深夜地铁与天桥为主线，用长焦压缩空间，把独行感放大。整支片子只用三处实景，却在剪辑节奏上与鼓点严格对齐。</p>
+            <div class="card-meta">
+              <span>成片 3分48秒</span>
+              <div class="mini-actions">
+                <button class="like" data-count="86" aria-label="点赞这部作品">赞 86</button>
+                <button class="save" aria-label="收藏这部作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-words="海边 森林 山谷 公路 自然 日出">
+          <div class="card-img">
+            <span class="tagline">自然</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70"
+                 alt="海边礁石与日出光线下的音乐MV外景拍摄现场" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《潮汐之间》— 民谣外景MV</h3>
+            <p>凌晨四点到海边等日出，一次成片。堂mv小草mv密桃用自然光与手持跟拍保留呼吸感，让歌曲里的辽阔与留白落在画面里。</p>
+            <div class="card-meta">
+              <span>成片 4分12秒</span>
+              <div class="mini-actions">
+                <button class="like" data-count="124" aria-label="点赞这部作品">赞 124</button>
+                <button class="save" aria-label="收藏这部作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="studio" data-words="棚拍 灯箱 色纸 简约 棚内 情绪">
+          <div class="card-img">
+            <span class="tagline">棚拍</span>
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70"
+                 alt="摄影棚内主唱在柔光灯与色纸灯光下完成MV棚拍" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《白噪音》— 棚拍极简版</h3>
+            <p>预算有限但要求质感，我们用两种色纸灯位切换构建情绪层次，一次布光拍完七组镜头，为音乐人节省了整整一天档期。</p>
+            <div class="card-meta">
+              <span>成片 3分05秒</span>
+              <div class="mini-actions">
+                <button class="like" data-count="57" aria-label="点赞这部作品">赞 57</button>
+                <button class="save" aria-label="收藏这部作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-words="剧情 雨夜 便利店 回忆 双线 叙事">
+          <div class="card-img">
+            <span class="tagline">剧情</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="雨夜街道灯光下音乐MV剧情片段中的人物回头瞬间" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《未寄出的信》— 叙事MV</h3>
+            <p>双时间线对照，现实与回忆交替推进。堂mv小草mv密桃在前期做了完整情绪曲线表，副歌落点处画面与和声同时打开。</p>
+            <div class="card-meta">
+              <span>成片 5分02秒</span>
+              <div class="mini-actions">
+                <button class="like" data-count="173" aria-label="点赞这部作品">赞 173</button>
+                <button class="save" aria-label="收藏这部作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-words="天台 屋顶 黄昏 城市 剪影 都市">
+          <div class="card-img">
+            <span class="tagline">城市</span>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70"
+                 alt="黄昏时城市天际线与天台剪影构成音乐MV城市题材画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《天台之上》— 都市摇滚</h3>
+            <p>整支MV在一栋老楼天台上完成，利用黄昏二十分钟的黄金光线抢拍主歌与副歌，节奏紧凑但画面饱满。</p>
+            <div class="card-meta">
+              <span>成片 3分36秒</span>
+              <div class="mini-actions">
+                <button class="like" data-count="98" aria-label="点赞这部作品">赞 98</button>
+                <button class="save" aria-label="收藏这部作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-words="山谷 公路 逆光 旅行 自然 风">
+          <div class="card-img">
+            <span class="tagline">自然</span>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70"
+                 alt="森林逆光光束中音乐MV旅行主题镜头的拍摄现场" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《风的去向》— 旅行系MV</h3>
+            <p>沿公路取景，用镜头运动制造在路上感。堂mv小草mv密桃这次只带两组机身，却靠光线与构图的变化撑起了四分钟的情绪转折。</p>
+            <div class="card-meta">
+              <span>成片 4分20秒</span>
+              <div class="mini-actions">
+                <button class="like" data-count="141" aria-label="点赞这部作品">赞 141</button>
+                <button class="save" aria-label="收藏这部作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--mute);margin-top:1.5rem">没有匹配的作品，换一个关键词试试，或点击「全部」查看完整作品集。</p>
+    </div>
+  </section>
+
+  <!-- 团队介绍 -->
+  <section class="block about" id="about">
+    <div class="wrap about-grid">
+      <figure class="about-img">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70"
+             alt="堂mv小草mv密桃团队在剪辑台前讨论音乐MV分镜与调色方案" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2>一支把音乐放在第一位的影像团队</h2>
+        <p>
+          堂mv小草mv密桃成立于一间不足二十平米的剪辑室。我们相信，音乐MV不是把歌手拍得漂亮就够了，
+          而是要让观众在画面里听见旋律没说出口的那一层意思。
+        </p>
+        <p>
+          因此我们的沟通从听歌开始：制作人、导演、摄影与美术坐在一起，先画出一张情绪曲线图，
+          再决定机位、光线和剪辑节奏。正是这套方法，让一首歌从试听到成片始终保持在同一个语境里。
+        </p>
+        <ul class="checklist">
+          <li>前期提供完整分镜脚本与拍摄日历，档期透明可查</li>
+          <li>自有摄影机、镜头组与灯光器材，减少外租成本</li>
+          <li>调色与混音同步推进，成片直接可上线各平台</li>
+          <li>交付含正片、竖版切片、封面帧与字幕文件</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <section class="block" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">制作流程</span>
+        <h2>四个阶段，把想法变成可播放的成片</h2>
+        <p>堂mv小草mv密桃的流程不复杂，但每个节点都有明确的交付物，音乐人每一步都知道现在进行到哪里。</p>
+      </div>
+      <div class="process-grid">
+        <div class="step">
+          <h3>听歌与创意会</h3>
+          <p>反复听歌，标记情绪转折与副歌落点，确认作品气质、拍摄预算与可执行范围，形成一页纸创意简报。</p>
+        </div>
+        <div class="step">
+          <h3>分镜与堪景</h3>
+          <p>输出分镜脚本，确定景别与镜头运动；实地勘景测光，确认场地方案与拍摄时段，避免开机当天出现变量。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>按场次推进，摄影组与灯光组协同；现场同步监看与回放，保证关键镜头当场确认，不把问题留到后期。</p>
+        </div>
+        <div class="step">
+          <h3>后期与交付</h3>
+          <p>粗剪对音乐节奏，精剪处理留白，调色统一影调，输出正片与竖版切片，并提供字幕与封面帧素材。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section class="block" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">合作反馈</span>
+        <h2>音乐人与制作公司怎么说</h2>
+        <p>以下反馈来自与堂mv小草mv密桃合作过的独立音乐人、厂牌与内容团队。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>第一次拍MV最怕被“绕晕”。他们把分镜讲得很直白，还提前告诉我哪些镜头外面拍不到、需要换成棚内，最后成片比我想象的更贴合歌曲。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><strong>林屿</strong><span>独立唱作人</span></div></div>
+        </div>
+        <div class="quote">
+          <p>我们一首歌要同时出横版与竖版。堂mv小草mv密桃在拍摄时就兼顾了竖屏构图，后期切片几乎没有损失，发出去的数据明显更好。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">苏</span><div><strong>苏晚</strong><span>厂牌内容负责人</span></div></div>
+        </div>
+        <div class="quote">
+          <p>预算不高，他们没有一味堆器材，而是把有限的条件用在光线与人物调度上。成片的质感完全看不出是小成本制作。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><strong>陈默</strong><span>独立乐队主唱</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>拍摄前你大概会问这些</h2>
+        <p>关于档期、预算、交付与素材使用的常见疑问，堂mv小草mv密桃在这里一次说清。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>一支音乐MV大概需要多长时间？</summary>
+          <p>常规作品从创意会到成片交付约三到四周：创意与分镜约一周，拍摄一至两天，后期剪辑调色约两周。如果档期紧张，也可以压缩成两周的加急方案，但需要提前确认场地与演员。</p>
+        </details>
+        <details class="faq">
+          <summary>预算如何构成？有没有透明报价？</summary>
+          <p>报价一般分为前期策划、拍摄执行、后期制作、器材与场地四部分。堂mv小草mv密桃会在创意会之后给出逐项明细，标注可选与必选内容，方便音乐人按实际预算调整，而不是给一个笼统总价。</p>
+        </details>
+        <details class="faq">
+          <summary>我只想拍一个简易版，不拍剧情可以吗？</summary>
+          <p>完全可以。棚拍极简、单场景表演、城市跟拍都是常见做法，这类方案的拍摄周期短、成片节奏干净，也更适合刚发行的新单曲。</p>
+        </details>
+        <details class="faq">
+          <summary>成片会提供哪些格式与素材？</summary>
+          <p>交付包含横版正片、竖版切片、封面帧图片与字幕文件。若需要，也可额外提供无水印素材包，用于二次剪辑与平台投放，具体在合同阶段确认。</p>
+        </details>
+        <details class="faq">
+          <summary>画面里的音乐版权需要注意什么？</summary>
+          <p>作品的音乐版权归音乐人所有，影像画面版权归属与使用范围会在合同中写明。堂mv小草mv密桃仍会保留部分作品集展示权，但会提前与音乐人沟通具体片段与展示范围。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把歌发给我们，先从一次听歌会开始</h2>
+        <p>不需要准备复杂的需求文档，一份音频、一句“我想要什么感觉”，就足够我们开始讨论。堂mv小草mv密桃会在三个工作日内回复档期与初步方案。</p>
+        <a class="btn btn-primary" href="#work">查看作品后预约</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>堂mv小草mv密桃</h4>
+        <p>原创音乐MV制作团队，专注歌曲影像创意、拍摄与后期成片交付，让每一首歌都有画面。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#work">作品集</a></li>
+          <li><a href="#about">团队介绍</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>可拍题材</h4>
+        <ul>
+          <li><a href="#work">城市夜行风格</a></li>
+          <li><a href="#work">自然外景</a></li>
+          <li><a href="#work">棚拍极简</a></li>
+          <li><a href="#work">双线叙事剧情</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@tangmv.example">hello@tangmv.example</a></li>
+          <li><a href="#contact">档期预约表格</a></li>
+          <li><a href="#voices">合作反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 堂mv小草mv密桃 · 音乐MV影像工作室</span>
+      <span>本站内容用于展示音乐MV制作能力</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"堂mv小草mv密桃",
+  "url":"https://tangmv.example/",
+  "description":"堂mv小草mv密桃是专注原创音乐MV的影像工作室，提供歌曲MV拍摄、视觉创意、后期调色与成片交付。",
+  "foundingDate":"2016",
+  "areaServed":"CN",
+  "knowsAbout":["音乐MV","原创MV拍摄","歌曲MV制作","MV后期调色","分镜脚本"],
+  "email":"hello@tangmv.example"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"堂mv小草mv密桃",
+  "url":"https://tangmv.example/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var words = (card.getAttribute('data-words') + ' ' + card.textContent).toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (q === '') || words.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 与 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + (liked ? base + 1 : base);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '点赞成功，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏这部作品' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
